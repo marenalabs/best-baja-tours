@@ -56,7 +56,7 @@ export const REVIEWS = [
 ] as const;
 
 // Dirección pública de la web. Se cambia cuando haya dominio definitivo.
-export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://best-baja-tours.vercel.app";
+export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://best-baja-tours-coralialabs.vercel.app";
 
 /** Datos estructurados del negocio. Sin AggregateRating: las notas son de otras plataformas. */
 export function localBusinessJsonLd(lang: "en" | "es") {
