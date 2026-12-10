@@ -1,0 +1,50 @@
+{
+  "brand": "Best Baja Tours",
+  "city": "La Paz",
+  "state": "Baja California Sur",
+  "sector": "otro",
+  "lang": "en",
+  "mode": "reserva",
+  "phone": "+52 612 117 5413",
+  "whatsapp": "https://wa.me/526121175413?text=Hi%2C%20Best%20Baja%20Tours.%20I%E2%80%99d%20like%20to%20make%20a%20reservation.",
+  "address": "Parque Cuauhtémoc, Paseo Álvaro Obregón, Zona Comercial, 23000 La Paz, B.C.S. (malecón, junto al skate park)",
+  "hours": [
+    "Monday–Friday 8:00 AM – 8:00 PM",
+    "Saturday 9:00 AM – 3:00 PM",
+    "Sunday closed"
+  ],
+  "services": [
+    "Sandboarding in the Mogote Dunes",
+    "ATV + Sandboarding",
+    "Sandboarding + Paddleboarding"
+  ],
+  "quickOptions": ["Sandboarding", "ATV + Sandboarding", "Sandboarding + Paddleboarding"],
+  "pages": ["Home", "Tours", "About", "Reviews", "FAQ", "Contact"],
+  "tone": "Cercano, familiar y tranquilo: gente de Baja que te enseña sus dunas. Sin presumir.",
+  "features": [
+    "Guided by locals from Baja California Sur",
+    "Beginner friendly, different dune levels",
+    "Photos and videos included",
+    "Free cancellation up to 24 hours before",
+    "Meeting point on the La Paz seafront (Parque Cuauhtémoc)",
+    "Spanish and English",
+    "LGBTQ+ friendly"
+  ],
+  "reviews": [
+    { "author": "Victoria Dueñas", "source": "Google", "text": "Totalmente recomendado! Excelentes guías, pacientes. Fue una experiencia muy divertida y las vistas de las dunas al atardecer son hermosas!" },
+    { "author": "Derek", "source": "Airbnb", "text": "Very chill and unpretentious. Juan Carlos shows you the basics and then let's you go as many times as you want." },
+    { "author": "Romeo S.", "source": "Viator", "text": "We had an incredible time sand boarding for the first time." }
+  ],
+  "ratings": [
+    { "source": "Google", "score": 4.9, "count": 13 },
+    { "source": "Tripadvisor", "score": 4.9, "count": 29 },
+    { "source": "Viator", "score": 4.9, "count": 56 },
+    { "source": "Airbnb", "score": 4.98, "count": 378 }
+  ],
+  "social": {
+    "facebook": "https://www.facebook.com/BestBajaTours/",
+    "tiktok": "https://www.tiktok.com/@bestbajatours",
+    "instagram": "bestbajatourslapaz"
+  },
+  "missing": ["email", "precios", "fotos", "logo", "horarios de salida"]
+}
