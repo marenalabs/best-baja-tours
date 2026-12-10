@@ -24,7 +24,7 @@ export function HeroVideo({ className = "" }: { className?: string }) {
   return (
     <video
       ref={ref}
-      className={`absolute inset-0 h-full w-full object-cover object-top ${className}`}
+      className={`absolute inset-0 h-full w-full object-cover object-top [@media(min-width:768px)_and_(min-aspect-ratio:1/1)_and_(max-aspect-ratio:3/2)]:object-[50%_72%] ${className}`}
       autoPlay
       muted
       loop
@@ -34,7 +34,7 @@ export function HeroVideo({ className = "" }: { className?: string }) {
       tabIndex={-1}
       poster="/video/hero-mobile-poster.jpg"
     >
-      <source src="/video/hero-landscape-1080p.mp4" type="video/mp4" media="(min-width: 768px) and (min-aspect-ratio: 5/4)" />
+      <source src="/video/hero-landscape-1080p.mp4" type="video/mp4" media="(min-width: 768px) and (min-aspect-ratio: 3/2)" />
       <source src="/video/hero-portrait-1080p.mp4" type="video/mp4" media="(min-width: 768px)" />
       <source src="/video/hero-mobile.mp4" type="video/mp4" />
     </video>
