@@ -18,11 +18,12 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
     <main id="top">
       <section className="on-dark relative isolate flex min-h-[100svh] flex-col overflow-hidden bg-sea-deep text-sand">
         <HeroVideo className="-z-20" />
-        <div aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-t from-ink/85 via-ink/35 to-ink/10" />
+        <div aria-hidden className="absolute inset-0 -z-10 bg-[linear-gradient(to_top,rgba(8,36,41,0.95)_0%,rgba(8,36,41,0.86)_34%,rgba(8,36,41,0.45)_60%,rgba(8,36,41,0.12)_100%)]" />
+        <div aria-hidden className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_80%_55%_at_15%_72%,rgba(8,36,41,0.65),transparent_70%)]" />
         <div className="mt-auto px-5 pb-16 pt-28 md:px-10 md:pb-24 md:pt-28">
           <div className="max-w-3xl">
-            <h1 className="text-[clamp(2.6rem,9vw,5.5rem)]">{d.home.h1}</h1>
-            <p className="mt-5 max-w-xl text-lg md:text-xl">{d.home.lead}</p>
+            <h1 className="text-[clamp(2.6rem,9vw,5.5rem)] [text-shadow:0_2px_28px_rgba(0,0,0,0.6),0_1px_3px_rgba(0,0,0,0.55)]">{d.home.h1}</h1>
+            <p className="mt-5 max-w-xl text-lg [text-shadow:0_1px_14px_rgba(0,0,0,0.6)] md:text-xl">{d.home.lead}</p>
           </div>
           <div className="mt-8 max-w-3xl">
             <p className="mb-3 text-sm font-semibold">{d.home.pick}</p>

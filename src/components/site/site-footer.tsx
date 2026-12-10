@@ -11,8 +11,8 @@ export function SiteFooter({ lang, d, nav, wa }: { lang: "en" | "es"; d: Dict["f
       <div className="mx-auto grid max-w-7xl gap-10 px-5 py-14 md:grid-cols-[1.2fr_1fr_1fr] md:px-10 md:py-16">
         <div>
           <div className="flex items-center gap-3">
-            <Seal size={52} />
-            <span className="font-[family-name:var(--font-display)] text-2xl leading-none">{BRAND}</span>
+            <Seal size={84} />
+            <span className="sr-only">{BRAND}</span>
           </div>
           <p className="mt-4 max-w-sm text-sand/85">{d.tagline}</p>
           <ul className="mt-5 flex flex-wrap gap-x-5 gap-y-1 text-sm">

@@ -1,16 +1,14 @@
 import Link from "next/link";
 import { ArrowUpRight, Check } from "lucide-react";
-import { DraftPhoto } from "@/components/portada/bits";
 import { Reveal } from "@/components/portada/reveal";
 import { CtaBand } from "./sections";
 import type { Dict } from "@/dictionaries/en";
 import { TOUR_SLUGS, waLink, type TourSlug } from "@/lib/brand";
-import { TOUR_PHOTOS } from "@/lib/photos";
+import { TourVideo } from "./tour-video";
 
 export function TourPage({ lang, slug, d }: { lang: "en" | "es"; slug: TourSlug; d: Dict }) {
   const t = d.tours[slug];
   const x = d.tourDetail[slug];
-  const ph = TOUR_PHOTOS[slug];
   const facts = [
     [d.site.facts.duration, t.duration],
     [d.site.facts.ages, t.ages],
@@ -36,7 +34,7 @@ export function TourPage({ lang, slug, d }: { lang: "en" | "es"; slug: TourSlug;
             <a href={waLink(t.wa)} target="_blank" rel="noopener" className="lift mt-7 inline-flex min-h-12 items-center justify-center rounded-full bg-sun px-7 font-semibold text-ink">{d.site.book}</a>
           </div>
           <Reveal>
-            <DraftPhoto src={ph.src} alt={ph.alt[lang]} width={ph.w} height={ph.h} priority label={d.site.photoLabel} sizes="(min-width: 768px) 40vw, 100vw" className="aspect-[4/5] rounded-3xl" />
+            <TourVideo slug={slug} label={d.home.draftVideo} className="aspect-[4/5] rounded-3xl" />
           </Reveal>
         </div>
       </section>

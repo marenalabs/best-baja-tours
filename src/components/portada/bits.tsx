@@ -2,16 +2,17 @@ import Image from "next/image";
 import { Phone } from "lucide-react";
 import { BRAND, PHONE_DISPLAY, PHONE_TEL, PLATFORMS } from "@/lib/brand";
 
-/** Sello del logo: pequeño y en círculo (el JPG es de 340 px). */
+/** Logo completo, sin fondo ni círculo. `size` es el alto en px; el ancho sale de la proporción 600x380. */
 export function Seal({ size = 56 }: { size?: number }) {
   return (
     <Image
-      src="/brand/logo-340.jpg"
-      alt="Best Baja Tours seal: brush lettering over sun, sea, dunes and a cactus"
-      width={size}
-      height={size}
-      className="rounded-full object-cover ring-2 ring-sand"
-      style={{ width: size, height: size }}
+      src="/brand/logo-sin-fondo.png"
+      alt="Best Baja Tours: logo con el sol, el mar, las dunas y un cactus"
+      width={600}
+      height={380}
+      sizes={`${Math.round(size * 1.58)}px`}
+      className="w-auto max-w-none drop-shadow-[0_1px_1px_rgba(255,255,255,0.9)]"
+      style={{ height: size }}
     />
   );
 }

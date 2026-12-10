@@ -37,8 +37,8 @@ export function SiteHeader({ lang, d, nav }: { lang: "en" | "es"; d: Dict["heade
     <header className={`z-40 ${bg} ${tone}`}>
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-5 py-3 md:px-10">
         <Link href={`/${lang}`} className="flex min-h-11 items-center gap-3" aria-label={d.homeAria}>
-          <Seal size={44} />
-          <span className="font-[family-name:var(--font-display)] text-xl leading-none">{BRAND}</span>
+          <Seal size={64} />
+          <span className="sr-only">{BRAND}</span>
         </Link>
 
         <nav aria-label={d.main} className="hidden items-center gap-1 lg:flex">
