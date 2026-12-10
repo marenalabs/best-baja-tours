@@ -7,7 +7,7 @@ import type { TourSlug } from "@/lib/brand";
  * Vídeo de un tour: en bucle y sin sonido, formato 4:5.
  * Con "reducir movimiento" se queda el fotograma de portada.
  */
-export function TourVideo({ slug, label, className = "" }: { slug: TourSlug; label: string; className?: string }) {
+export function TourVideo({ slug, className = "" }: { slug: TourSlug; className?: string }) {
   const ref = useRef<HTMLVideoElement>(null);
 
   useEffect(() => {
@@ -36,7 +36,6 @@ export function TourVideo({ slug, label, className = "" }: { slug: TourSlug; lab
       >
         <source src={`/video/tours/${slug}.mp4`} type="video/mp4" />
       </video>
-      <span className="absolute bottom-2 left-2 rounded-full bg-ink/75 px-2.5 py-1 text-xs font-medium text-sand">{label}</span>
     </div>
   );
 }

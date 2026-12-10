@@ -47,7 +47,6 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
             <RatingsRow count={d.reviews.count} />
           </div>
         </div>
-        <span className="absolute right-3 top-20 rounded-full bg-ink/75 px-2.5 py-1 text-xs font-medium text-sand md:right-10">{d.home.draftVideo}</span>
         <DuneEdge className="absolute inset-x-0 bottom-[-1px] text-sand" />
       </section>
 
