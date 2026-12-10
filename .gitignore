@@ -43,5 +43,5 @@ next-env.d.ts
 .coralia/
 
 # material pesado y borradores sin permiso del dueño (no va al repositorio)
-hero-video/
-brand/
+/hero-video/
+/brand/
